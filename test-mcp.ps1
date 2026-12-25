@@ -1,5 +1,5 @@
 # Usage (app running):  powershell -ExecutionPolicy Bypass -File .\test-mcp.ps1
-$base = "http://localhost:8081"
+$base = "https://food-ordering-agent-ak60.onrender.com"
 $token = (Invoke-RestMethod "$base/api/eval/token" -Method Post -ContentType "application/json" `
   -Body '{"diet":"veg","allergens":["peanut"],"city":"Bengaluru","budget":500}').token
 Write-Host "TOKEN: $token"

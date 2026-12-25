@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* Neon theme. Unlayered rules override Tailwind utilities. */
+:root { color-scheme: dark; }
+body {
+  font-family: "Exo 2", system-ui, sans-serif;
+  color: #e6e9ff;
+  min-height: 100dvh;
+  background: radial-gradient(circle at 15% 0%, #3b136b 0, transparent 45%),
+              radial-gradient(circle at 100% 100%, #06455c 0, transparent 45%), #090a16;
+  background-attachment: fixed;
+}
+h1, h2 { font-family: "Orbitron", system-ui, sans-serif; letter-spacing: .06em; }
+.bg-white, .bg-orange-100 { background: rgb(255 255 255 / .06); backdrop-filter: blur(12px); }
+.border-orange-100, .border-orange-200, .border-stone-300 { border-color: rgb(111 231 255 / .25); }
+.bg-orange-600, .bg-gradient-to-r { background: linear-gradient(100deg, #7c3aed, #0891b2); color: #fff; }
+button.bg-orange-600:hover { background: linear-gradient(100deg, #8b5cf6, #06b6d4); box-shadow: 0 0 18px #22d3ee80; }
+.bg-orange-500 { background: #22d3ee; }
+.bg-amber-100, .bg-stone-100 { background: rgb(34 211 238 / .1); }
+.text-orange-600, .text-orange-700, .text-amber-700 { color: #67e8f9; }
+.text-stone-500, .text-stone-600 { color: #a5abd0; }
+.text-red-700 { color: #ff8fa3; }
+.shadow-xl, .shadow-sm { box-shadow: 0 0 24px rgb(124 58 237 / .25); }
+.outline-orange-500 { outline-color: #22d3ee; }
+select option { background: #11132a; }
+button { cursor: pointer; }
